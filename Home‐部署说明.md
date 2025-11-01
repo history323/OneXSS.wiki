@@ -12,7 +12,7 @@ Welcome to the OneXSS wiki!
 
 # 二、 创建D1数据库
 
-![image-20231011125526562](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011125526562.png)
+![image-20231011125526562](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011125526562.png)
 
 - 数据库名称: `platform-db`
 - 位置: `自动` 或勾选 `亚太地区`
@@ -21,13 +21,13 @@ Welcome to the OneXSS wiki!
 
 - 创建后记录D1数据库ID
 
-  ![image-20231011134144341](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011134144341.png)
+  ![image-20231011134144341](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011134144341.png)
 
 ---
 
 # 三、 创建KV
 
-![image-20231011125918227](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011125918227.png)
+![image-20231011125918227](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011125918227.png)
 
 - 命名空间名称: `JSKV`
 
@@ -35,7 +35,7 @@ Welcome to the OneXSS wiki!
 
 - 创建后记录KV命名空间ID
 
-  ![image-20231011134221684](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011134221684.png)
+  ![image-20231011134221684](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011134221684.png)
 
 ---
 
@@ -49,7 +49,7 @@ Welcome to the OneXSS wiki!
 >
 > 若存在大陆地区网络问题,请自行配置代理
 
-- [查看OneXSS-API开源项目](https://github.com/onxss/OneXSS-API)
+- [查看OneXSS-API开源项目](https://github.com/history323/OneXSS-API)
 
 ## 1. 配置部署环境
 
@@ -130,7 +130,7 @@ curl 'http://localhost:8976/oauth/callback?code=xxxxxx'
 # 登陆成功将会提示 Successfully logged in.
 ```
 
-![image-20231011135130362](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011135130362.png)
+![image-20231011135130362](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011135130362.png)
 
 ## 5. wrangler部署API项目
 
@@ -138,11 +138,11 @@ curl 'http://localhost:8976/oauth/callback?code=xxxxxx'
 npx wrangler deploy
 ```
 
-![image-20231011135627990](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011135627990.png)
+![image-20231011135627990](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011135627990.png)
 
 ## 6. 前往Cloudflare控制面板查看该Workers项目部署情况
 
-![image-20231011140011305](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011140011305.png)
+![image-20231011140011305](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011140011305.png)
 
 ## 7. 设置自定义域名(可选)
 
@@ -150,7 +150,7 @@ npx wrangler deploy
 
 - 该域名的主域名必须在该账户中
 
-  ![image-20231011141915566](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011141915566.png)
+  ![image-20231011141915566](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011141915566.png)
 
 ---
 
@@ -158,17 +158,17 @@ npx wrangler deploy
 
 ## 1. 创建Pages应用程序
 
-- **Fork OneXSS项目** => [点击前往](https://github.com/onxss/OneXSS/fork)
+- **Fork OneXSS项目** => [点击前往](https://github.com/history323/OneXSS/fork)
 
 - 点击 连接到Git -> 连接到Github
 
 - 在Github授权页面中，授权所有仓库 或 授权Fork的OneXSS项目，并点击`Install & Authorize`
 
-  ![image-20231011140745073](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011140745073.png)
+  ![image-20231011140745073](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011140745073.png)
 
 - 在Cloudflare页面中点击`开始设置`
 
-  ![image-20231011141051146](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011141051146.png)
+  ![image-20231011141051146](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011141051146.png)
 
 - 修改部署构建设置,修改后点击部署和保存
 
@@ -181,7 +181,7 @@ npx wrangler deploy
     
     - > 部署成功后,请尽量不要修改`PASSWORD_SALT`,否则会出现登陆异常
 
-  ![image-20231011141258182](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011141258182.png)
+  ![image-20231011141258182](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011141258182.png)
 
 - 等待`部署到Cloudflare全球网络`完成
 
@@ -193,15 +193,15 @@ npx wrangler deploy
 
   - `生产兼容性标志` 新增 `nodejs_compat`
 
-    ![image-20231011142515966](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011142515966.png)
+    ![image-20231011142515966](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011142515966.png)
 
   - KV命名空间绑定
 
-    ![image-20231011142737484](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011142737484.png)
+    ![image-20231011142737484](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011142737484.png)
 
   - D1数据库绑定
 
-    ![image-20231011142807507](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011142807507.png)
+    ![image-20231011142807507](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011142807507.png)
 
 ## 3. 重新部署项目
 
@@ -209,7 +209,7 @@ npx wrangler deploy
 
 - 等待部署完成,即可进入使用
 
-  ![image-20231011143357130](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011143357130.png)
+  ![image-20231011143357130](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011143357130.png)
 
 ---
 
@@ -222,6 +222,6 @@ npx wrangler deploy
   - JS接口域名: `填写OneXSS API项目的域名`
   - 用户名/密码/邮箱 请自行填写
 
-  ![image-20231011143842053](https://raw.githubusercontent.com/onxss/OneXSS/main/assets/image-20231011143842053.png)
+  ![image-20231011143842053](https://raw.githubusercontent.com/history323/OneXSS/main/assets/image-20231011143842053.png)
 
 - 提交后稍等几秒即可初始化完毕
